@@ -1,0 +1,13 @@
+build/
+cmake-build-*/
+*.user
+*.o
+*.obj
+moc_*
+ui_*
+qrc_*
+Makefile
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+qamera
